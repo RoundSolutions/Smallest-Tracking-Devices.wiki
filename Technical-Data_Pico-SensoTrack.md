@@ -82,3 +82,5 @@
 </tbody>
 </table>
 </div>
+
+[Datasheet Download](http://www.roundsolutions.com/media/pdf/PCB-PST-2G_Pico-SensoTrack_Datasheet_EN_v1.03.pdf)
