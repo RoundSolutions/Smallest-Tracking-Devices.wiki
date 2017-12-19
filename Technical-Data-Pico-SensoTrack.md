@@ -1,5 +1,3 @@
-## Pico-SensoTrack 
-
 <div style="text-align: justify;" align="left">&nbsp;</div>
 <div style="text-align: justify;" align="left">&nbsp;</div>
 <div style="text-align: justify;" align="left">
