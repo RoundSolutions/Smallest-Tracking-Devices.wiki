@@ -10,10 +10,6 @@
 <td>PCB</td>
 </tr>
 <tr>
-<td class="property">Produktfamilie</td>
-<td>Pico Senso Tracker</td>
-</tr>
-<tr>
 <td class="property">Verf&uuml;gbar f&uuml;r</td>
 <td>AFRICA, APAC, AUSTRALIA, EMEA, LATIN AMERICA, NORTH AMERICA, RUSSIA</td>
 </tr>
