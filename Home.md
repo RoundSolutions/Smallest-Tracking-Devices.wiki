@@ -12,4 +12,4 @@ The small tracking device can be carried comfortably in the pocket, on a keyring
 The NanoTracker uses a SIRF 4 GPS chipset and an IoT Cellular module from Telit, which uses the 2G, 3G or 4G standard depending on the version while the Pico-SensoTrack uses a 2G module.
 With a 350mAH battery, the tracking devices can deliver up to 4 working days. 
 
-Find more information about the worldwide smallest Tracking Devices: http://www.roundsolutions.com/en/nanotracker/#start
+Find more information about the worldwide smallest Tracking Devices: http://www.roundsolutions.com/de/kleinste-gps-gsm-tracker/
