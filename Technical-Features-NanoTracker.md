@@ -9,10 +9,6 @@
 <td><span style="font-size: small;">PCB</span></td>
 </tr>
 <tr>
-<td class="property"><span style="font-size: small;">Produktfamilie</span></td>
-<td><span style="font-size: small;">Nano Tracker</span></td>
-</tr>
-<tr>
 <td class="property"><span style="font-size: small;">Verf&uuml;gbar f&uuml;r</span></td>
 <td><span style="font-size: small;">AFRICA, APAC, AUSTRALIA, EMEA, LATIN AMERICA, NORTH AMERICA, RUSSIA</span></td>
 </tr>
