@@ -82,3 +82,5 @@
 </tbody>
 </table>
 </div>
+
+[Datasheet Download](http://www.roundsolutions.com/media/pdf/PCB-NT-HAUPT_NanoTracker_Datasheet_EN_v1.07.pdf)
