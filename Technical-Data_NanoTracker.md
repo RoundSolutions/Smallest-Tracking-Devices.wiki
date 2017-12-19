@@ -1,4 +1,3 @@
-## NanoTracker
 <div style="text-align: justify;" align="left"><span>&nbsp;</span></div>
 <div style="text-align: justify;" align="left">&nbsp;</div>
 <div style="text-align: justify;" align="left">
